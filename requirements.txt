@@ -1,0 +1,7 @@
+faster-whisper>=1.1.0
+# PyAV 19 removed an option faster-whisper still uses; keep it below 19
+av<19
+# Window design and drag-and-drop
+customtkinter>=5.2
+tkinterdnd2>=0.4
+pillow
